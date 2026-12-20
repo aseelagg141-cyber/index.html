@@ -294,11 +294,11 @@
       const el = document.createElement("span");
       el.className = "particle";
       el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-      el.style.left = ${x}px;
-      el.style.top = ${y}px;
-      el.style.setProperty("--dx", ${(Math.random() - 0.5) * 140}px);
-      el.style.setProperty("--dy", ${-30 - Math.random() * 80}px);
-      el.style.setProperty("--rot", ${(Math.random() - 0.5) * 55}deg);
+      el.style.left = `${x}px`;
+      el.style.top = `${y}px`;
+      el.style.setProperty("--dx", `${(Math.random() - 0.5) * 140}px`);
+      el.style.setProperty("--dy", `${-30 - Math.random() * 80}px`);
+      el.style.setProperty("--rot", `${(Math.random() - 0.5) * 55}deg`);
       document.body.appendChild(el);
 
       setTimeout(() => el.remove(), 1850);
